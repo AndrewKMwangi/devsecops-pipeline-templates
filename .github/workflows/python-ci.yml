@@ -80,9 +80,7 @@ jobs:
           COVERAGE_THRESHOLD: ${{ inputs.coverage-threshold }}
         run: |
           if [[ ! "$COVERAGE_THRESHOLD" =~ ^([0-9]{1,2}|100)(\.[0-9]+)?$ ]] || \
-             awk "BEGIN { exit !($COVERAGE_THRESHOLD >= 0 && $COVERAGE_THRESHOLD <= 100) }"; then
-            :
-          else
+             ! awk "BEGIN { exit !($COVERAGE_THRESHOLD >= 0 && $COVERAGE_THRESHOLD <= 100) }"; then
             echo "Coverage threshold must be between 0 and 100."
             exit 1
           fi
