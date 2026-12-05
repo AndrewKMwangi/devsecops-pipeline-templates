@@ -6,7 +6,7 @@ DevSecOps Pipeline Templates is a reusable CI/CD framework built with GitHub Act
 
 The framework is designed to be consumed by multiple application repositories rather than maintaining a separate, independently implemented pipeline for every project.
 
-The initial implementation will support Java/Spring Boot and Node.js applications, with container delivery and Kubernetes GitOps deployment capabilities.
+The framework supports Java/Spring Boot, Node.js, and Python applications, with container delivery and Kubernetes GitOps capabilities where required by the consumer.
 
 ## 2. Project Objectives
 
@@ -48,7 +48,7 @@ Future validation will use a second application to demonstrate that the framewor
 |---|---|
 | CI/CD orchestration | GitHub Actions |
 | Java applications | Java 21, Maven, Spring Boot |
-| Frontend applications | Node.js, React, Vite |
+| Frontend applications | Node.js, React, Vite |\n| Python services | Python 3.14, FastAPI, pytest, coverage.py |
 | Containerization | Docker |
 | Container registry | GitHub Container Registry |
 | Kubernetes | Kubernetes, Helm |
